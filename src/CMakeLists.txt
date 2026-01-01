@@ -67,3 +67,11 @@ endif()
 if (OTBR_BACKBONE_ROUTER)
     add_subdirectory(backbone_router)
 endif()
+
+# ==================================================================//
+
+if (OTBR_IPFIX)
+    add_subdirectory(ipfix)
+endif()
+
+# ==================================================================//
